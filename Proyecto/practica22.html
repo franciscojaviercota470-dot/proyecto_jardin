@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./practica22.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA PAZ</title>
+     <script>
+    document.addEventListener('DOMContentLoaded', () => {
+            // 1. Coordenadas (Latitud, Longitud)
+     const coords = [24.1426, -110.3127];
+         // 2. Inicializar el mapa
+            const map = L.map('interactive-map').setView(coords, 15);
+            // 3. Añadir capa de diseño (OpenStreetMap)
+               L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+        // 4. Añadir un marcador
+    const marker = L.marker(coords).addTo(map);
+    // 5. Añadir un globo de información (Popup)
+        marker.bindPopup("<b>¡Estamos aquí!</b><br>Calle Principal #123.").openPopup();});
+</script>
+
+</head>
+<body>
+    <div class="main">
+<div class="ciudad">
+<h1 class="lpz">
+    La Paz turismo
+</h1>
+</div>
+<div class="opciones">
+<nav>
+   <ul>
+    <li>
+        <a href="#inicio">Inicio</a>    </li>
+    <li>
+        <a href="#about">Acerca de</a>    </li>
+    <li>
+        <a href="#">Atracciones</a>    </li>
+    <li>
+        <a href="#">Actividades</a>    </li>
+    <li>
+        <a href="#">Gastronomia</a>    </li>
+    <li>
+        <a href="#">Ospedaje</a>    </li>
+    <li>
+        <a href="#">Contacto</a>    </li>
+   </ul> 
+</nav>
+</div>
+    </div>
+    <!--inicia carrusel-->
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="./hotel lujo.jpg" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="./ballena.jpg" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="./kayak.jpg" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="./snorkel.jpg" class="d-block w-100" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    <section id="inicio">
+<div class="inicio">
+<h1 class="inicio-texto">Descubre La Paz</h1>
+<p class="inicio-parrafo">El paraíso escondido de Baja California Sur</p>
+</div>
+    </section>
+    <section id="about">
+        <h1 class="about-lpz">Acerca de La Paz</h1>
+        <div class="about-principal">
+            <div class="principal-hijo">
+                <p>La Paz, capital del estado de Baja California Sur, es una hermosa ciudad costera ubicada en el Mar de Cortés, también conocido como el "Acuario del Mundo" según Jacques Cousteau.</p>
+                <p>Con su nombre que significa "La Paz" en español, esta ciudad vive a la altura de su nombre, ofreciendo un ambiente tranquilo y relajado, perfecto para aquellos que buscan escapar del bullicio de las grandes ciudades turísticas.</p>
+                <p>Fundada en 1535 por Hernán Cortés, La Paz tiene una rica historia que se remonta a los tiempos prehispánicos cuando fue habitada por los indígenas Pericúes. Hoy en día, es un destino turístico que combina belleza natural, cultura, gastronomía y aventuras al aire libre.</p>
+            </div>
+            <div class="principal-hijo">
+                <img class="about-imagen" src="./LaPaz_BajaCalifornia7.webp" alt=""> 
+            </div>
+        </div>
+    </section>
+    <section id="atracciones">
+<h1 class="about-lpz">Atracciones Turísticas</h1>
+  <div class="atracciones-main">
+<div class="atracciones-hijo"><img class="atracciones-imagen" src="./balandra_beach__2_.jpg" alt="">
+<h3 class="atracciones-lugar">Playa Balandra</h3>
+<p class="atracciones-info">Considerada una de las playas más hermosas de México, con aguas cristalinas y su famosa formación rocosa "El Hongo".</p></div>
+<div class="atracciones-hijo"><img class="atracciones-imagen" src="./La-Paz-malecon.webp" alt="">
+<h3 class="atracciones-lugar">Malecón de la Paz</h3>
+<p class="atracciones-info">Un paseo marítimo de 5 km con esculturas, restaurantes y vistas impresionantes del atardecer sobre el Mar de Cortés.</p></div>
+<div class="atracciones-hijo"><img class="atracciones-imagen" src="./Isla_Esp_ritu_Santo_FITUPAZ_b91fb0a7-3c9a-4d30-b40d-065fafe70a63.jpg" alt="">
+<h3 class="atracciones-lugar">Isla Espirítu Santo</h3>
+<p class="atracciones-info"">Reserva de la Biosfera de la UNESCO con playas vírgenes, acantilados y una colonia de lobos marinos para nadar junto a ellos.</p></div>
+<div class="atracciones-hijo"><img class="atracciones-imagen" src="./catedral.jpg" alt="">
+<h3 class="atracciones-lugar">Catedral de Nuestra Señora de La Paz</h3>
+<p class="atracciones-info">Hermoso templo construido en 1861 con una arquitectura única y un importante valor histórico para la ciudad.</p></div>
+   </div>
+    </section>
+    <!--inica sección de actividades-->
+    <section id="actividades">
+        <h1 class="about-lpz">Actividades</h1>
+          <div class="atracciones-main">
+        <div class="atracciones-hijo"><img class="atracciones-imagen" src="./tiburon ballena.webp" alt="">
+        <h3 class="atracciones-lugar">Nado con Tiburón Ballena</h3>
+        <p class="atracciones-info">De octubre a febrero, experimenta la emoción de nadar junto al pez más grande del mundo en su hábitat natural.</p></div>
+        <div class="atracciones-hijo"><img class="atracciones-imagen" src="./snorkel.jpg" alt="">
+        <h3 class="atracciones-lugar">Snorkel y Buceo</h3>
+        <p class="atracciones-info">Explora los arrecifes coloridos y la abundante vida marina del Mar de Cortés, hogar de más de 900 especies de peces.</p></div>
+        <div class="atracciones-hijo"><img class="atracciones-imagen" src="./kayak.jpg" alt="">
+        <h3 class="atracciones-lugar">Kayak en Bahías Tranquilas</h3>
+        <p class="atracciones-info"">Rema a través de las aguas tranquilas de Balandra o Espíritu Santo, explorando cuevas y playas escondidas.</p></div>
+        <div class="atracciones-hijo"><img class="atracciones-imagen" src="./ballena.jpg" alt="">
+        <h3 class="atracciones-lugar">Avistamiento de Ballenas</h3>
+        <p class="atracciones-info">De enero a marzo, observa ballenas grises y jorobadas durante su migración anual a las cálidas aguas del Mar de Cortés.</p></div>
+           </div>
+            </section>
+             <!--inica sección de gastronomía-->
+             <section id="gastronomia">
+                <h1 class="about-lpz">Gastronomía</h1>
+                  <div class="atracciones-main">
+                <div class="atracciones-hijo"><img class="atracciones-imagen" src="./almeja.jpg" alt="">
+                <h3 class="atracciones-lugar">Almeja Chocolata</h3>
+                <p class="atracciones-info">El manjar local por excelencia, preparada a la parrilla con limón, ajo y especias locales.</p></div>
+                <div class="atracciones-hijo"><img class="atracciones-imagen" src="./tacos pescado.jpg" alt="">
+                <h3 class="atracciones-lugar">Tacos de Pescado</h3>
+                <p class="atracciones-info">Deliciosos tacos de pescado fresco empanizado, servidos con repollo, crema y salsa picante.</p></div>
+                <div class="atracciones-hijo"><img class="atracciones-imagen" src="./mariscos.jpg" alt="">
+                <h3 class="atracciones-lugar">Mariscos Frescos</h3>
+                <p class="atracciones-info"">Desde camarones y pulpo hasta ceviche y aguachile, La Paz ofrece los mariscos más frescos del Mar de Cortés.</p></div>
+                <div class="atracciones-hijo"><img class="atracciones-imagen" src="./machaca.jpg" alt="">
+                <h3 class="atracciones-lugar">Machaca</h3>
+                <p class="atracciones-info">Plato tradicional de carne seca deshebrada, típico de la región norte de México, servido con huevos o en burritos.</p></div>
+                   </div>
+                    </section>
+                    <!--inica sección de hospedaje-->
+                    <section id="hospedaje">
+                        <h1 class="about-lpz">Hospedaje</h1>
+                          <div class="atracciones-main">
+                        <div class="atracciones-hijo"><img class="atracciones-imagen" src="./hotel lujo.jpg" alt="">
+                        <h3 class="atracciones-lugar">Hoteles de lujo</h3>
+                        <p class="atracciones-info">Resorts frente al mar con todas las comodidades, spas, piscinas infinitas y vistas espectaculares.</p></div>
+                        <div class="atracciones-hijo"><img class="atracciones-imagen" src="./hotel boutique.jpg" alt="">
+                        <h3 class="atracciones-lugar">Hoteles Boutique</h3>
+                        <p class="atracciones-info">Alojamientos con encanto y atención personalizada, perfectos para una experiencia auténtica.</p></div>
+                        <div class="atracciones-hijo"><img class="atracciones-imagen" src="./apartamentos.jpg" alt="">
+                        <h3 class="atracciones-lugar">Apartamentos y Casas</h3>
+                        <p class="atracciones-info"">Opciones para familias o grupos que buscan más espacio y la posibilidad de cocinar.</p></div>
+                        <div class="atracciones-hijo"><img class="atracciones-imagen" src="./hostales.jpg" alt="">
+                        <h3 class="atracciones-lugar">Hostales</h3>
+                        <p class="atracciones-info">Alternativas económicas para viajeros con presupuesto limitado, ideales para conocer a otros viajeros.</p></div>
+                           </div>
+                            </section>
+                            <div class="container marketing">
+
+                                <!-- Three columns of text below the carousel -->
+                                <div class="row">
+                                  <div class="col-lg-4">
+                                        <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./La-Paz-malecon.webp" alt="">
+                                    <h2>Heading</h2>
+                                    <p>Some representative placeholder content for the three columns of text below the carousel. This is the first column.</p>
+                                    <p><a class="btn btn-secondary" href="#">View details &raquo;</a></p>
+                                  </div><!-- /.col-lg-4 -->
+                                  <div class="col-lg-4">
+                                    
+                                         <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./ballena.jpg" alt="">
+                                    <h2>Heading</h2>
+                                    <p>Another exciting bit of representative placeholder content. This time, we've moved on to the second column.</p>
+                                    <p><a class="btn btn-secondary" href="#">View details &raquo;</a></p>
+                                  </div><!-- /.col-lg-4 -->
+                                  <div class="col-lg-4">
+                                    
+                                       <img  class="bd-placeholder-img rounded-circle" width="140" height="140" src="./hostales.jpg" alt="">
+                                    <h2>Heading</h2>
+                                    <p>And lastly this, the third column of representative placeholder content.</p>
+                                    <p><a class="btn btn-secondary" href="#">View details &raquo;</a></p>
+                                  </div><!-- /.col-lg-4 -->
+                                </div><!-- /.row -->
+                            <section id="mapa-section" class="map-section">
+    <h2 class="about-texto">Mapa Interactivo</h2>
+    <div class="container">
+        <h2>Nuestra Ubicación</h2>
+        <p>Visítanos en nuestras oficinas centrales.</p>
+        <div id="interactive-map"></div>
+    </div>
+</section>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<section id="informacion">
+                        <h1 class="about-lpz">Información practica</h1>
+                          <div class="atracciones-main">
+                        <div class="atracciones-hijo">
+                        <h3 class="atracciones-lugar">Clima</h3>
+                        <p class="atracciones-info">La Paz tiene un clima desértico cálido con temperaturas promedio de 24-35°C en verano y 15-25°C en invierno. La mejor época para visitar es de noviembre a mayo.</p></div>
+                        <div class="atracciones-hijo">
+                        <h3 class="atracciones-lugar">Cómo llegar</h3>
+                        <p class="atracciones-info">El Aeropuerto Internacional de La Paz (LAP) recibe vuelos nacionales. También puedes llegar en ferry desde Topolobampo o Mazatlán, o por carretera desde Los Cabos (2 horas).</p></div>
+                        <div class="atracciones-hijo">
+                        <h3 class="atracciones-lugar">Transporte Local</h3>
+                        <p class="atracciones-info"">Opciones para familias o grupos que buscan más espacio y la posibilidad de cocinar.</p></div>
+                        <div class="atracciones-hijo">
+                        <h3 class="atracciones-lugar">Consejos de Seguridad</h3>
+                        <p class="atracciones-info">La Paz es considerada una de las ciudades más seguras de México. Como en cualquier destino, mantén precauciones básicas con tus pertenencias.</p></div>
+                           </div>
+                            </section>
+                            <section id="contacto">
+                                <div class="contacto-main">
+                                    <div class="contacto-hijo">
+                                        <h3 class="contacto-titulo">Contacto</h3>
+                                        <p class="contacto-info">
+                                            Email: info@turismo-lapaz.com<br><br>
+
+                                             Teléfono: +52 612 123 4567<br><br>
+
+                                      Dirección: Oficina de Turismo, Malecón de La Paz, BCS, México
+                                        </p>
+                                    </div>
+                                    <div class="contacto-hijo">
+                                        <h3 class="contacto-titulo">Redes Sociales</h3>
+                                        <p class="contacto-info">Facebook<br> 
+                                            Instagram <br> 
+                                            Twitter<br> 
+                                            YouTube</p>
+                                        </div>
+                                    
+                                    <div class="contacto-hijo">
+                                        <h3 class="contacto-titulo">Enlaces Útiles</h3>
+                                        <p class="contacto-info">
+                                            Gobierno de BCS<br>
+                                        Secretaría de Turismo<br>
+                                              Emergencias<br>
+                                            Mapa del Sitio
+                                        </p>
+                                    </div>
+                                    </div>
+                                <div class="contacto-main">
+                                    <div class="derechos-hijo">
+                                        <p class="derechos-info">© 2025 La Paz Turismo - Todos los derechos reservados</p>
+                                    </div>
+                                </div>
+                            </section>
+                            
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIO</title>
+    <style>
+        form{
+            font-size:17px ;
+            background-color: beige;
+        }
+        body{
+background-color: bisque;
+        }
+    </style>
+</head>
+<body>
+   <h1 style="text-align: center;">Manejo de formularios</h1> 
+   <form style="margin-left: 100px; margin-right: 100px;" action="mailto:franciscojaviercota470@gmail.com">
+       <fieldset>
+           <legend>Información personal</legend>
+           <label for="">CURP:</label>
+           <input type="text" size="30" maxlength="18">
+           <label for="">Nombre:</label>
+           <input type="text" size="40">
+           <label for="">Apellidos:</label>
+           <input type="text" size="40">
+           <br>
+           <br>
+           <label for="">Fecha de nacimiento:</label>
+           <input type="date" name="" id="">
+           <label for="">Edad:</label>
+           <input type="number" name="" id="">
+           <label for="">Genero:</label>
+           <input name="genero" type="radio">
+           <label for="">Hombre</label>
+           <input name="genero" type="radio">
+           <label for="">Mujer</label>
+           <br>
+           <br>
+           <label for="">Nivel de estudios:</label>
+           <select name="" id="">
+               <option value="0">Primaria</option>
+               <option value="1">Secundaria</option>
+               <option value="2">Preparatoria</option>
+               <option value="3">Universidad</option>
+           </select>
+           <br>
+           <br>
+           <label for="">Usuario:</label>
+           <input type="text">
+           <label for="">Contraseña:</label>
+           <input type="password" id="micontraseña">
+           <input type="checkbox" id="vercontraseña" onclick="togglepassword()">
+           <label for="">Mostrar/Ocultar</label>
+
+       </fieldset>
+       <fieldset>
+        <legend>Encuesta rapida</legend>
+        <p>¿Qué sistema operativo sabes usar?</p>
+        <input type="checkbox"> Windows
+        <input type="checkbox"> Mac OS
+        <input type="checkbox"> Linux
+        <p>¿Cuál sistema operativo prefieres?</p>
+        <input type="radio" name="sistema"> Windows
+        <input type="radio" name="sistema"> Mac OS
+        <input type="radio" name="sistema"> Linux
+        <p>Captura tus estudios</p>
+        <textarea name="" id="" rows="5" cols="60"></textarea>
+       </fieldset>
+   </form>
+   <input style="margin-left: 102px; margin-top: 5px;" type="submit">
+</body>
+</html>

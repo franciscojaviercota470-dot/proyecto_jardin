@@ -1,0 +1,14 @@
+.catalogo-padre{
+height: auto;
+width: 100%;
+display: flex;
+margin-top: 50;
+}
+.hijo1{
+    height: 100%;
+    width: 100%;
+}
+.hijo2{
+    height: 100%;
+    width: 100%;
+}

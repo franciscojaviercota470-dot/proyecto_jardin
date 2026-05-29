@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contraseña</title>
+</head>
+<body>
+  <label for="">usuarios:</label>
+  <input type="text">
+  <label for="">Contraseña</label> 
+  <input type="password" id="password">
+  <input type="checkbox" id="show-pass" onchange="oncheck(this)">
+  <label for="show-pass" id="label-show">mostrar Contraseña</label>
+  <script>
+      function oncheck(e){
+          var inputpassword=document.getElementById("password")
+          var labelshow=document.getElementById("label-show")
+          inputpassword.type=e.checked ? "text" : "password";
+          labelshow.textContent=e.checked ? "ocultar contraseña" : "mostrar contraseña";
+      }
+  </script> 
+</body>
+</html>
